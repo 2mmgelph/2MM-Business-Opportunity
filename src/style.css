@@ -1,164 +1,185 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>2 Minute Miracle Gel PH | Business Opportunity</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-<link rel="stylesheet" href="src/style.css">
-</head>
-<body>
-<header>
-  <div class="wrap">
-    <span class="brand">2 Minute Miracle Gel PH</span>
-    <a class="btn" href="mailto:2mmgelphilippines@gmail.com?subject=Book%20a%20call%3A%202%20Minute%20Miracle%20Gel%20PH%20business">Book a call</a>
-  </div>
-</header>
+:root {
+  --yellow: #fff8bd;
+  --cyan: #0ec2e1;
+  --blue: #1f628e;
+  --white: #ffffff;
+  --line: rgba(14, 194, 225, .35);
+  --heading: "Young Serif", Georgia, serif;
+  color-scheme: light;
+}
 
-<main>
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1>A little jar with a two-minute wow. Now it can be yours.</h1>
-      <p class="lead">We’re passing on the exclusive Philippine distribution of 2 Minute Miracle Gel, with a distributor network already in place.</p>
-      <a class="btn" href="mailto:2mmgelphilippines@gmail.com?subject=Book%20a%20call%3A%202%20Minute%20Miracle%20Gel%20PH%20business">Book a call</a>
-    </div>
-    <div class="jar"><img src="assets/hero-holding-jar.png" alt="Hand holding a jar of 2 Minute Miracle Gel"></div>
-  </div>
-</section>
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  margin: 0;
+  padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+  background: var(--white);
+  color: var(--blue);
+  font: 400 18px/1.65 Karla, system-ui, sans-serif;
+}
+h1, h2, h3 { margin: 0; font-family: var(--heading); font-weight: 400; line-height: 1.1; }
+h2 { margin-bottom: 16px; font-size: clamp(28px, 4vw, 40px); }
+p { margin: 0; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
 
-<section class="proof">
-  <div class="wrap">
-    <p>Over 1 million jars sold around the world, seen on US TV, and notified with FDA Philippines.</p>
-  </div>
-</section>
+/* Layout */
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+section { padding: 88px 0; }
+section.alt { background: var(--yellow); }
+.lead { max-width: 56ch; }
 
-<section class="note">
-  <div class="wrap">
-    <h2>A New Chapter for 2 Minute Miracle Gel</h2>
-    <p>Hello! The best way to understand 2 Minute Miracle Gel is to experience it for yourself. Simply rub it onto your skin, and in about two minutes, you’ll see dead skin roll away.</p>
-    <p>Our journey with 2 Minute Miracle Gel began in 2014, when the brand was still young. Over the years, it introduced us to wonderful customers and delivered results that helped build its place in the skincare market. When the main distributor’s contract ended, we had to put operations on hold.</p>
-    <p>In February 2026, we acquired the distribution rights, opening the door to a new chapter for the brand.</p>
-    <p>Today, as our business priorities move in a different direction, we’re exploring the opportunity to pass the business on to someone who can build on what we’ve established and take it further.</p>
-    <p>We believe 2 Minute Miracle Gel still has plenty of potential, and we’d love to see it continue growing under the right hands.</p>
-    <p><strong>Could that be you? We’d love to start a conversation.</strong></p>
-  </div>
-</section>
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .15s;
+}
+.btn:hover { transform: translateY(-2px); }
 
-<section class="alt" id="why">
-  <div class="wrap">
-    <h2>Why you might love this business</h2>
-    <div class="why">
-      <div>
-        <h3>Exclusive territory</h3>
-        <p>You hold the exclusive distribution rights for the Philippines, so no one else sells the product through official channels.</p>
-      </div>
-      <div>
-        <h3>An effective product</h3>
-        <p>Dead skin visibly rolls away in about two minutes. That makes the product easy to demonstrate and easy to sell.</p>
-      </div>
-      <div>
-        <h3>Distributors already in place</h3>
-        <p>An existing distributor network means you start with sales channels instead of building them from zero.</p>
-      </div>
-    </div>
-  </div>
-</section>
+/* Header and footer */
+header {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 10;
+  padding: 20px 0;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+header.scrolled { box-shadow: 0 4px 24px rgba(31, 98, 142, .1); }
+header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.brand { font: 400 19px var(--heading); }
+footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; text-align: center; }
 
-<section id="numbers">
-  <div class="wrap">
-    <h2>The business at a glance</h2>
-    <dl class="numbers">
-      <div><dt>Sales, last 12 months</dt><dd>[Amount in PHP]</dd></div>
-      <div><dt>Profit margin</dt><dd>[Percentage]</dd></div>
-      <div><dt>Active distributors</dt><dd>[Number]</dd></div>
-      <div><dt>Time left on distribution rights</dt><dd>[Years or months]</dd></div>
-      <div><dt>Can the rights transfer to a buyer?</dt><dd>[Answer and conditions]</dd></div>
-      <div><dt>Stock value included</dt><dd>[Amount in PHP]</dd></div>
-    </dl>
-  </div>
-</section>
+/* Hero */
+.hero { padding: 72px 0 96px; background: var(--yellow); }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.hero h1 { margin-bottom: 20px; font-size: clamp(36px, 5vw, 58px); line-height: 1.15; }
+.hero .lead { margin-bottom: 32px; font-size: 19px; }
 
-<section id="product">
-  <div class="wrap split">
-    <div class="photo"><img src="assets/product-lifestyle.png" alt="2 Minute Miracle Gel in use"></div>
-    <div>
-      <h2>The product</h2>
-      <p class="lead">2 Minute Miracle Gel by Ice Elements is a non-abrasive exfoliating gel that does the work of seven products in one jar.</p>
-      <ul class="facts">
-        <li>7-in-1: cleanses, exfoliates, brightens, minimizes pores, primes, hydrates, and supports anti-aging</li>
-        <li>Gentle on all skin types, with no grains and no harsh acids</li>
-        <li>FDA Philippines notified cosmetic</li>
-      </ul>
-    </div>
-  </div>
-</section>
+/* Photo frames */
+.jar, .photo { display: grid; place-items: center; overflow: hidden; background: var(--white); font-size: 15px; text-align: center; }
+.jar { aspect-ratio: 4 / 5; border-radius: 999px 999px 24px 24px; }
+.photo { aspect-ratio: 4 / 5; border-radius: 24px 999px 24px 24px; }
+.jar img, .photo img, .formats img, .face img { width: 100%; height: 100%; object-fit: cover; }
 
-<section id="formats">
-  <div class="wrap">
-    <h2>Two ways to try it</h2>
-    <div class="formats">
-      <figure><div><img src="assets/product-jar.png" alt="2 Minute Miracle Gel jar"></div><figcaption><strong>The jar</strong>For regular use at home</figcaption></figure>
-      <figure><div><img src="assets/product-sachet.png" alt="2 Minute Miracle Gel trial sachet"></div><figcaption><strong>The trial sachet</strong>An easy first try for new customers</figcaption></figure>
-    </div>
-    <p class="portfolio"><a class="btn" href="https://2mmgelph.github.io/2MM-Product-Portfolio/" target="_blank" rel="noopener">View the product portfolio</a></p>
-  </div>
-</section>
+/* Highlight banner */
+.proof { padding: 40px 0; background: var(--blue); color: var(--white); text-align: center; }
+.proof p { max-width: 34ch; margin: 0 auto; font: 400 clamp(20px, 2.6vw, 27px)/1.5 var(--heading); }
 
-<section class="alt" id="included">
-  <div class="wrap">
-    <h2>What we’ll hand over to you</h2>
-    <p class="lead">Everything you need to take over the business from day one.</p>
-    <div class="inc">
-      <div><strong>Exclusive distribution rights</strong><span>For the Philippines</span></div>
-      <div><strong>Inventory included</strong><span>Stock on hand, ready to sell</span></div>
-      <div><strong>The online store</strong><span><a href="https://2mmgelph.com" target="_blank" rel="noopener">Visit our shop at 2mmgelph.com</a></span></div>
-      <div><strong>Social media accounts</strong><span>Established brand presence</span></div>
-      <div><strong>Customer list</strong><span>Existing buyers to re-engage</span></div>
-      <div><strong>Supplier relationship</strong><span>Direct line to the source</span></div>
-      <div><strong>Handover support</strong><span>2 weeks of guidance, plus supplier and distributor introductions</span></div>
-    </div>
-  </div>
-</section>
+/* Our story */
+.note .wrap { max-width: 680px; }
+.note p { margin-bottom: 18px; font-size: 20px; }
 
-<section id="recognition">
-  <div class="wrap">
-    <h2>Awards for Ice Elements</h2>
-    <p class="lead">These awards were given to Ice Elements, the brand behind the gel.</p>
-    <div class="awards">
-      <div class="award"><h3>Skincare Company of the Year</h3><p>2026, CorporateLiveWire</p></div>
-      <div class="award"><h3>Best Rapid-Result Skincare Brand</h3><p>2025, Lux Life Global Excellence Awards</p></div>
-    </div>
-  </div>
-</section>
+/* Reasons to buy */
+#why { padding-top: 0; background: var(--white); }
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 40px; }
+.why h3 { margin-bottom: 10px; font-size: 22px; }
+.why div::before {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 18px;
+  border-radius: 50% 50% 50% 6px;
+  background: var(--cyan);
+}
 
-<section class="insta">
-  <div class="wrap">
-    <h2>See us on Instagram</h2>
-    <p>Take a look at the gel and our community.</p>
-    <a class="btn" href="https://www.instagram.com/2mmgelphilippines/" target="_blank" rel="noopener">Visit our Instagram</a>
-  </div>
-</section>
+/* Business numbers */
+#numbers { padding-top: 0; }
+.numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0 0; }
+.numbers div { padding: 20px; border: 2px dashed var(--cyan); border-radius: 16px; }
+.numbers dt { font-size: 15px; }
+.numbers dd { margin: 8px 0 0; font: 400 22px/1.3 var(--heading); }
 
-<section class="alt cta" id="contact">
-  <div class="wrap">
-    <h2>Curious? Let’s talk.</h2>
-    <p class="lead">Full financial details and next steps are shared on a call. Send an email and we’ll set a time.</p>
-    <div class="person">
-      <div class="face"><img src="assets/contact-person.png" alt="Our contact person"></div>
-      <p><strong>Jo</strong>2mmgelphilippines@gmail.com</p>
-    </div>
-    <a class="btn" href="mailto:2mmgelphilippines@gmail.com?subject=Book%20a%20call%3A%202%20Minute%20Miracle%20Gel%20PH%20business">Book a call</a>
-  </div>
-</section>
-</main>
+/* Product */
+#product { background: var(--yellow); }
+.split { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+.facts { margin: 24px 0 0; padding: 0; list-style: none; }
+.facts li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.facts li:last-child { border-bottom: 0; }
 
-<footer>
-  <div class="wrap">2 Minute Miracle Gel PH. Exclusive Philippine distribution of Ice Elements skincare.</div>
-</footer>
-<button class="to-top" type="button" aria-label="Back to top">↑</button>
-<script src="src/script.js"></script>
-</body>
-</html>
+/* Jar and sachet */
+#formats { text-align: center; }
+.formats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 680px; margin: 28px auto 0; }
+.formats figure { margin: 0; }
+.formats div { display: grid; place-items: center; aspect-ratio: 1; overflow: hidden; border-radius: 999px 999px 24px 24px; background: var(--yellow); font-size: 14px; }
+.formats figcaption { margin-top: 12px; font-size: 16px; }
+.formats strong { display: block; font: 400 22px var(--heading); }
+.portfolio { margin-top: 28px; }
+
+/* What's included */
+#included { background: var(--white); }
+.inc { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; margin-top: 32px; }
+.inc div { padding: 18px 0; border-bottom: 2px dotted var(--cyan); }
+.inc strong { display: block; font-family: var(--heading); font-size: 23px; font-weight: 400; }
+.inc span { font-size: 16px; }
+.inc a { color: var(--blue); font-weight: 700; }
+
+/* Awards */
+#recognition { padding: 0 0 48px; }
+.awards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 32px; }
+.award { padding: 28px; border-radius: 24px; background: var(--yellow); }
+.award h3 { margin-bottom: 6px; font-size: 21px; }
+.award p { font-size: 16px; }
+
+/* Instagram */
+.insta { padding: 56px 0 72px; text-align: center; }
+.insta p { margin-bottom: 20px; }
+
+/* Contact */
+.cta { text-align: center; }
+.cta h2 { max-width: 20ch; margin-right: auto; margin-left: auto; }
+.cta .lead { margin: 0 auto 32px; }
+.person { display: flex; justify-content: center; align-items: center; gap: 16px; margin-bottom: 28px; text-align: left; }
+.person strong { display: block; font: 400 21px var(--heading); }
+.person p { min-width: 0; overflow-wrap: anywhere; }
+.face { flex: none; display: grid; place-items: center; width: 84px; height: 84px; overflow: hidden; border: 2px solid var(--cyan); border-radius: 50%; background: var(--white); font-size: 13px; }
+
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--cyan);
+  border-radius: 50%;
+  background: var(--blue);
+  color: var(--white);
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(24px);
+  transition: opacity .5s ease, transform .5s cubic-bezier(.22, 1, .36, 1), visibility 0s .5s;
+}
+.to-top.show { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+
+/* Mobile */
+@media (max-width: 760px) {
+  section { padding: 60px 0; }
+  .brand { font-size: 16px; }
+  header .btn { padding: 10px 18px; white-space: nowrap; }
+  .hero { padding: 48px 0 64px; }
+  .hero .wrap, .split { grid-template-columns: 1fr; gap: 36px; }
+  .jar { width: 100%; max-width: 300px; margin: 0 auto; }
+  .photo { width: 100%; max-width: 420px; margin: 0 auto; }
+  .why, .numbers, .inc, .awards { grid-template-columns: 1fr; }
+  .why { gap: 28px; }
+}
+@media (max-width: 480px) {
+  .formats { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn, .to-top { transition: none; }
+  .to-top { transform: none; }
+}
