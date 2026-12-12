@@ -47,13 +47,15 @@ header {
   position: sticky;
   top: env(safe-area-inset-top, 0px);
   z-index: 10;
-  padding: 20px 0;
+  padding: 0;
   background: var(--white);
   border-bottom: 1px solid var(--line);
 }
 header.scrolled { box-shadow: 0 4px 24px rgba(31, 98, 142, .1); }
-header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
 .brand { font: 400 19px var(--heading); }
+.forsale { padding: 7px 24px; background: var(--blue); color: var(--white); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.forsale span { margin-left: 6px; padding: 2px 10px; border-radius: 999px; background: var(--yellow); color: var(--blue); }
 footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; text-align: center; }
 
 /* Hero */
@@ -92,7 +94,7 @@ footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; te
 
 /* Business numbers */
 #numbers { padding-top: 0; }
-.numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0 0; }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 28px 0 0; }
 .numbers div { padding: 20px; border: 2px dashed var(--cyan); border-radius: 16px; }
 .numbers dt { font-size: 15px; }
 .numbers dd { margin: 8px 0 0; font: 400 22px/1.3 var(--heading); }
@@ -122,15 +124,16 @@ footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; te
 .inc a { color: var(--blue); font-weight: 700; }
 
 /* Awards */
-#recognition { padding: 0 0 48px; }
+#recognition { padding: 88px 0 48px; }
 .awards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-top: 32px; }
 .award { padding: 28px; border-radius: 24px; background: var(--yellow); }
 .award h3 { margin-bottom: 6px; font-size: 21px; }
 .award p { font-size: 16px; }
 
-/* Instagram */
+/* Social links */
 .insta { padding: 56px 0 72px; text-align: center; }
 .insta p { margin-bottom: 20px; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
 /* Contact */
 .cta { text-align: center; }
@@ -162,10 +165,18 @@ footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; te
 }
 .to-top.show { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
 
+/* Tablet */
+@media (max-width: 960px) {
+  .numbers { grid-template-columns: repeat(2, 1fr); }
+}
+
 /* Mobile */
 @media (max-width: 760px) {
   section { padding: 60px 0; }
+  #recognition { padding: 60px 0 48px; }
   .brand { font-size: 16px; }
+  .forsale { padding: 6px 16px; font-size: 12px; }
+  header .wrap { padding-top: 14px; padding-bottom: 14px; }
   header .btn { padding: 10px 18px; white-space: nowrap; }
   .hero { padding: 48px 0 64px; }
   .hero .wrap, .split { grid-template-columns: 1fr; gap: 36px; }
@@ -176,6 +187,7 @@ footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; te
 }
 @media (max-width: 480px) {
   .formats { grid-template-columns: 1fr; }
+  .links .btn { flex: 1 1 100%; text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
